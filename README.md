@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi 👋, I'm Bablu Kumar Sahani
 
-<!--
-**bablume351-crypto/bablume351-crypto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👨‍💻 About Me
+QA Engineer with 5+ years of experience in Manual and Automation Testing.
 
-Here are some ideas to get you started:
+## 🔧 Skills
+- Manual Testing
+- Automation Testing (Selenium + Java)
+- API Testing (Postman, REST Assured)
+- TestNG, Maven
+- Jira, Agile
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+- Selenium Automation Framework
+- API Testing Project
+- Manual Testing (Test Cases & Bug Reports)
+
+## 📫 Contact
+- Email: bablume351@gmail.com
